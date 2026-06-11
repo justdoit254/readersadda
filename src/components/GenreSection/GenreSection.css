@@ -1,0 +1,140 @@
+.genre-section {
+  margin-top: 5rem;
+  margin-left: 4rem;
+  margin-right: 4rem;
+  max-width: 100vw;
+  /* opacity: 0;
+  transform: translateY(100px);
+  transition: transform 0.6s ease, opacity 0.6s ease; */
+}
+
+.genre-section.jump-up {
+  /* margin-top: 5rem;
+  margin-left: 4rem;
+  margin-right: 4rem;
+  max-width: 100vw; */
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.genre-heading {
+  font-size: 5rem;
+  font-weight: 600;
+}
+
+.genre-images {
+  display: grid;
+  grid-auto-columns: 1fr;
+  grid-template-columns: repeat(6, 1fr);
+  column-gap: 16px;
+  margin-top: 2rem;
+}
+
+.genre-image.fantasy {
+  background-image: url('../../media/images/fantasy-genre.jpg');
+  background-position: 35%;
+  background-repeat: no-repeat;
+  background-size: cover;
+  height: 78vh;
+  position: relative;
+}
+.genre-image.romance {
+  background-image: url('../../media/images/romance-genre.avif');
+  background-position: 50%;
+  background-repeat: no-repeat;
+  background-size: cover;
+  height: 78vh;
+  position: relative;
+
+}
+.genre-image.mystery {
+  background-image: url('../../media/images/mystery-genre.jpg');
+  background-position: 50%;
+  background-repeat: no-repeat;
+  background-size: cover;
+  height: 78vh;
+  position: relative;
+
+}
+.genre-image.self-help {
+  background-image: url('../../media/images/selfhelp-genre.png');
+  background-position: 50%;
+  background-repeat: no-repeat;
+  background-size: cover;
+  height: 78vh;
+  position: relative;
+
+}
+.genre-image.biography {
+  background-image: url('../../media/images/biography-genre.webp');
+  background-position: 70%;
+  background-repeat: no-repeat;
+  background-size: cover;
+  height: 78vh;
+  position: relative;
+
+}
+.genre-image.history {
+  background-image: url('../../media/images/history-genre.jpg');
+  background-position: 30%;
+  background-repeat: no-repeat;
+  background-size: cover;
+  height: 78vh;
+  position: relative;
+
+}
+
+.fantasy:hover,
+.romance:hover,
+.mystery:hover,
+.self-help:hover,
+.biography:hover,
+.history:hover .genre-title{
+  cursor: pointer;
+}
+
+.margin88 {
+  margin-top: 88px;
+}
+
+.genre-title {
+  text-transform: uppercase;
+  color: #fff;    /* change to gray color of search bar background */
+  transform: translate3d(0px, 620%, 0px) rotateZ(-90deg);
+  transform-origin: left;
+  transform-style: preserve-3d;
+  transition: all 1s ease;
+  font-weight: 600;
+  font-size: 4rem;
+  letter-spacing: 5px;
+  width: fit-content;
+  height: fit-content;
+  z-index: 2;
+  position: absolute;
+  left: 6rem;
+  bottom: 10%;
+  white-space: nowrap;
+  opacity: 0;
+  pointer-events: none;
+}
+
+.genre-image-overlay {
+  opacity: 0;
+  background-image: linear-gradient(8deg, #000, rgba(255, 255, 255, 0));
+  position: absolute;
+  top: 0%;
+  bottom: 0%;
+  left: 0%;
+  right: 0%;
+  height: 100%;
+  pointer-events: none;
+}
+
+.genre-image:hover .genre-title {
+  transform: translate3d(0px, 100%, 0px) rotateZ(-90deg); 
+  opacity: 1;
+}
+
+.genre-image:hover .genre-image-overlay {
+  opacity: 1;
+}

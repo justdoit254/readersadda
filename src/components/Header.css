@@ -1,0 +1,74 @@
+.header-container {
+  background-color: var(--color-orange);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1.5rem;
+  color: var(--color-white);
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+.header-left {
+  display: flex;
+  align-items: center;
+}
+
+.hamburger-icon {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.hamburger-line {
+  background-color: var(--color-white);
+  height: 1px;
+  margin-top: 2.5px;
+}
+
+.hamburger-line-short {
+  width: 30px;
+}
+
+.hamburger-line-long {
+  width: 60px;
+}
+
+.explore-text {
+  margin-left: 0.8rem;
+  font-size: 1.25rem;
+}
+
+.header-title {
+  font-size: 1.75rem;
+  margin-left: -2rem;
+  cursor: pointer;
+}
+
+.join-adda {
+  font-size: 1.25rem;
+}
+
+@media (max-width: 768px) {
+  .explore-text {
+    display: none;
+  }
+
+  .header-title {
+    font-size: 1rem;
+    margin-left: 0;
+  }
+
+  .join-adda {
+    font-size: 0.75rem;
+  }
+
+  .hamburger-line-short {
+    width: 20px;
+  }
+
+  .hamburger-line-long {
+    width: 40px;
+  }
+}

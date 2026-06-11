@@ -1,23 +1,19 @@
-import logo from './logo.svg';
-import './App.css';
+import { Footer } from "./components/Footer/Footer";
+import { Header } from "./components/Header";
+import { Informational } from "./components/Informational/Informational";
+import { WhyRead } from "./components/WhyRead/WhyRead";
+import HomePage from "./pages/HomePage";
+import SingleBookPage from "./pages/SingeBookPage";
 
 function App() {
   return (
     <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
+      <Header />
+      <HomePage />
+      {/* <SingleBookPage /> */}
+      <WhyRead />
+      <Informational />
+      <Footer />
     </div>
   );
 }

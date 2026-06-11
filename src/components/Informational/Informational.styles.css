@@ -1,0 +1,145 @@
+.informational-section {
+  margin: 1rem 3rem;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  column-gap: 3vw;
+  overflow: hidden;
+}
+
+.faq-section {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.faq {
+  margin-bottom: 15px;
+}
+.open-close-box {
+  border: 1px solid green;
+  border-radius: 8px;
+  padding: 8px 15px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.question {
+font-size: 0.9rem;
+font-weight: 500;
+cursor: pointer;
+/* color: peru; */
+}
+.faq:hover .question{
+  color: peru;
+}
+.icon {
+  width: 35px;
+  height: 35px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+}
+.vertical-line {
+  background-color: red;
+  width: 2px;
+  height: 70%;
+  border-radius: 3px;
+  position: absolute;
+  transition: transform 0.1s ease-in;
+  /* transform: rotate(45deg); */
+}
+.horizontal-line {
+  background-color: red;
+  height: 2px;
+  width: 70%;
+  border-radius: 3px;
+  position: absolute;
+  transition: transform 0.1s ease-in;
+  /* transform: rotate(45deg); */
+}
+.answer {
+  font-size: 0.9rem;
+  margin-left: 15px;
+  margin-top: 3px;
+  overflow: hidden;
+  transition: all 0.1s ease-in;
+  height: 0;
+  opacity: 0;
+}
+
+.color {
+  color: peru;
+}
+.angle {
+  transform: rotate(45deg);
+}
+.visibility {
+  height: auto;
+  opacity: 1;
+}
+
+.newsletter-section {
+  /* background: linear-gradient('red', 'green'); */
+  background-color: peru;
+  margin-bottom: 15px;
+  padding: 1.5vw;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  border-radius: 8px;
+}
+.text-section {
+  margin: 10px;
+  padding: 10px;
+  text-align: center;
+}
+.join-text {
+  font-size: 1.8rem;
+}
+.heading-text {
+  font-size: 2.1rem;
+  font-weight: 500;
+  margin-top: 10px;
+}
+.support-text {
+  line-height: 1.5;
+  font-size: 1.4rem;
+  margin: 5px 10px;
+  text-align: center;
+}
+.email-section {
+  /* margin: 5px auto; */
+  /* display: flex; */
+  /* flex-direction: row; */
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+}
+.email-input-section {
+  overflow: hidden;
+  background-color: #f0f0f0;
+  border-radius: 15rem;
+  width: 80%;
+  display: flex;
+  align-items: center;
+  position: relative;
+}
+.eamil-input {
+  flex: 1;
+  height: 8vh;
+  border: none;
+  padding: 5px 0 5px 20px;
+  background-color: #f0f0f0;
+  font-size: 1.1rem;
+}
+.add-button {
+  border-radius: 15rem;
+  border: none;
+  background-color: green;
+  color: white;
+  font-size: 1.2rem;
+  padding: 10px 15px;
+  /* position: relative;
+  right: 4rem; */
+}

@@ -1,0 +1,126 @@
+.why-read-points {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  margin: 2rem;
+}
+
+.why-read-section {
+  margin-top: 3rem;
+}
+
+.why-read-heading {
+  font-size: 3rem;
+  font-weight: 500;
+  margin-left: 3rem;
+}
+
+.why-read-card {
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: center;
+  margin: 0 1.5rem;
+}
+
+.why-read-top {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  height: 210px;
+  position: relative;
+  z-index: -1;
+}
+
+.why-read-index {
+  font-size: 16rem;
+  font-weight: 500;
+  position: absolute;
+  line-height: 80%;
+}
+
+.why-read-title {
+  max-width: 160px;
+  position: relative;
+  text-align: center;
+  font-size: 2rem;
+  font-weight: 400;
+  z-index: 10;
+  top: 0;   /*-25%*/
+  opacity: 0;   /*1*/
+  transition: all 0.5s ease;
+  color: peru;
+}
+
+.why-read-circles-container {
+  display: flex;
+  flex-direction: column;
+  position: relative;
+  justify-content: center;
+  align-items: center;
+  left: 10%;
+  top: -12%;
+}
+.circle-2, .circle-3 {
+  border-radius: 50%;
+  animation: pulse 2s infinite ease-in-out;
+  position: absolute;
+}
+.circle-1 {
+  animation-delay: 0s;
+  background-color: rgba(255,0,0,1);
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+}
+.circle-2 {
+  animation-delay: 0s;
+  background-color: rgba(255,0,0,0.60);
+  width: 18px;
+  height: 18px;
+}
+.circle-3 {
+  animation-delay: 0s;
+  background-color: rgba(255,0,0,0.30);
+  width: 24px;
+  height: 24px;
+}
+
+@keyframes pulse {
+  0% {
+    transform: scale(1);
+    opacity: 0.1;
+  }
+  50% {
+    transform: scale(1.5);
+    opacity: 1;
+  }
+  100% {
+    transform: scale(1);
+    opacity: 0.1;
+  }
+}
+
+.why-read-bottom {
+  text-align: center;
+  transform: translateY(0%); /* -70%*/
+  transition: all 0.5s ease;
+  opacity: 0;   /*1*/
+  pointer-events: none;  /*all*/
+  cursor: none;
+  z-index: 10;
+  font-size: 1rem;
+  color: peru;
+}
+
+.activate-title {
+  top: -25%;
+  opacity: 1;
+}
+
+.activate-text {
+  transform: translateY(-70%);
+  opacity: 1;
+  pointer-events: auto;
+}
